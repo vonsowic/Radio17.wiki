@@ -1,2 +1,3 @@
-Welcome to the Radio17 wiki!
-![Logo](2015.radio17.pl/wp-content/uploads/2015/03/Logo-R17-liner-2.png)
+[[https://github.com/vonsowic/Radio17/blob/master/app/src/main/res/drawable/logo.png|alt=octocat]]
+
+Radio17 to nieoficjalna kliencka aplikacja na system Android umożliwiająca słuchanie radia i czytanie artykułów.
